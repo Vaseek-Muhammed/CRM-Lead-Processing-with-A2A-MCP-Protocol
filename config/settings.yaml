@@ -1,0 +1,9 @@
+email:
+  imap_server: "imap.example.com"
+  username: "vaseekaitinos@gmail.com"
+  password: "dnujchbycepeigub"
+crm:
+  db_path: "db/crm.db"
+dashboard:
+  host: "127.0.0.1"
+  port: 5000
